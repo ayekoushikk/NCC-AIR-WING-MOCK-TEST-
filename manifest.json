@@ -1,0 +1,19 @@
+{
+  "name": "NCC Air Wing & Virus SW 80 SOP Portal",
+  "short_name": "NCC Air Wing",
+  "description": "Offline-ready study notes, flashcards, practice drills, and timed mock tests for NCC Air Wing Special Subjects and Virus SW 80 SOP.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b111e",
+  "theme_color": "#0b111e",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
